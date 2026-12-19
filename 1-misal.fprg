@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1-misal"/>
+        <attribute name="authors" value="8Jup2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 04:39:34 "/>
+        <attribute name="created" value="OEp1cDI7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwNDoxMTozOCAiOzIzODQ="/>
+        <attribute name="edited" value="OEp1cDI7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwNDozOTozNCAiOzI7MjQ5OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c" type="String" array="False" size=""/>
+            <declare name="soz" type="String" array="False" size=""/>
+            <assign variable="soz" expression="&quot;awa&quot;"/>
+            <while expression="soz=&quot;awa&quot;">
+                <output expression="&quot;login kiritin&quot;" newline="True"/>
+                <input variable="a"/>
+                <output expression="&quot;porol kiritin&quot;" newline="True"/>
+                <input variable="b"/>
+                <if expression="a=&quot;kamal&quot; and b=&quot;2213&quot;">
+                    <then>
+                        <output expression="&quot;saytimiz, xosh kelibsiz&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;login yamasa porol qate&quot;" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;jane login porol kiritesiz be&quot;" newline="True"/>
+                <input variable="soz"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
